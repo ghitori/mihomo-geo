@@ -1,0 +1,3 @@
+payload:
+- DOMAIN-REGEX,.+\.dkr\.ecr\.[^\.]+\.amazonaws\.com$
+- DOMAIN-REGEX,^productionresultssa\d+\.blob\.core\.windows\.net$
